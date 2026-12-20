@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GREEN CUP — место, где начинается хороший день.">
+  <title>GREEN CUP — Coffee House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">GREEN<span> CUP.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">
+      ☰
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Главная</a>
+      <a href="#menu">Меню</a>
+      <a href="#about">О нас</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <a href="#menu" class="header-button">Наше меню ↗</a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">COFFEE · PEOPLE · MOMENTS</span>
+
+        <h1>Твой день.<br>
+          Твой <span>кофе.</span><br>
+          Твой момент.
+        </h1>
+
+        <p>
+          Больше, чем просто кофе.
+          Место, где можно остановиться,
+          насладиться моментом и зарядиться энергией.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#menu" class="primary-button">Смотреть меню ↗</a>
+          <a href="#about" class="text-button">Наша история</a>
+        </div>
+
+        <div class="hero-info">
+          <div>
+            <strong>100%</strong>
+            <span>Любовь к кофе</span>
+          </div>
+          <div>
+            <strong>Fresh</strong>
+            <span>Каждый день</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000"
+          alt="Свежесваренный кофе"
+        >
+        <div class="image-label">
+          <span>OUR SPECIALTY</span>
+          <strong>Made with love.</strong>
+        </div>
+        <div class="floating-badge">GOOD<br>COFFEE<br>GOOD DAY</div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">OUR FAVORITES</span>
+          <h2>Выбери свой <span>вкус.</span></h2>
+        </div>
+        <p>Любимые напитки, приготовленные<br>с вниманием к каждой детали.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="drink-card">
+          <div class="drink-image">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700" alt="Капучино">
+          </div>
+          <div class="drink-details">
+            <div>
+              <h3>Капучино</h3>
+              <p>Нежная молочная пенка и эспрессо.</p>
+            </div>
+            <strong>220 ₽</strong>
+          </div>
+          <span class="drink-tag">POPULAR</span>
+        </article>
+
+        <article class="drink-card">
+          <div class="drink-image">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=700" alt="Латте">
+          </div>
+          <div class="drink-details">
+            <div>
+              <h3>Латте</h3>
+              <p>Мягкий вкус и бархатная текстура.</p>
+            </div>
+            <strong>250 ₽</strong>
+          </div>
+          <span class="drink-tag">FAVORITE</span>
+        </article>
+
+        <article class="drink-card">
+          <div class="drink-image">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=700" alt="Американо">
+          </div>
+          <div class="drink-details">
+            <div>
+              <h3>Американо</h3>
+              <p>Классический насыщенный кофе.</p>
+            </div>
+            <strong>180 ₽</strong>
+          </div>
+          <span class="drink-tag">CLASSIC</span>
+        </article>
+      </div>
+
+      <p class="demo-note">Учебное меню. Названия и цены вымышлены.</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <div class="about-image">
+        <img
+          src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1000"
+          alt="Уютная кофейня"
+        >
+      </div>
+
+      <div class="about-content">
+        <span class="eyebrow">A LITTLE ABOUT US</span>
+        <h2>Создаём моменты,<br>а не просто <span>кофе.</span></h2>
+        <p>
+          GREEN CUP — концепция уютного пространства,
+          где каждая чашка кофе становится маленьким
+          удовольствием. Хороший вкус начинается
+          с качественных ингредиентов и внимания к деталям.
+        </p>
+        <a href="#contacts" class="primary-button">Найти нас ↗</a>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="contacts-section" id="contacts">
+      <span class="eyebrow">COME SAY HELLO</span>
+      <h2>Будем рады <span>встрече.</span></h2>
+
+      <div class="contacts-grid">
+        <div class="contact-item">
+          <span>АДРЕС</span>
+          <strong>Омск, демонстрационный адрес</strong>
+        </div>
+
+        <div class="contact-item">
+          <span>ВРЕМЯ РАБОТЫ</span>
+          <strong>Ежедневно · 09:00–21:00</strong>
+        </div>
+
+        <div class="contact-item">
+          <span>ТЕЛЕФОН</span>
+          <strong>+7 (000) 000-00-00</strong>
+        </div>
+      </div>
+
+      <a href="https://yandex.ru/maps/" target="_blank" rel="noopener noreferrer" class="primary-button">
+        Открыть карту ↗
+      </a>
+
+      <p class="demo-note">Контакты и адрес демонстрационные.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo">GREEN<span> CUP.</span></a>
+    <p>© 2026 GREEN CUP. Учебный проект.</p>
+    <a href="#home">Наверх ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
